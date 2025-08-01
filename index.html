@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Team Members</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="intro">
+        <h1>Meet Our Team</h1>
+        <h2>A bunch of young web developers aiming to revolutionize the field</h2>
+    </div>
+    <div class="member-grid">
+        <div class="person" data-name="Waleed" data-role="Manager" data-bio="Waleed leads the team with strategic direction and ensures smooth coordination across all roles.">
+            <img class="pfp" src="img/pp.png" alt="">
+            <h3>Waleed</h3>
+            <h4>Manager</h4>
+            <a href="">
+                <img class="link" src="img/link.svg" alt="">
+            </a>
+        </div>
+        <div class="person" data-name="Haider" data-role="Coder" data-bio="Haider specializes in writing clean, efficient code and handles backend logic and integrations.">
+            <img class="pfp" src="img/pp.png" alt="">
+            <h3>Haider</h3>
+            <h4>Coder</h4>
+            <a href="">
+                <img class="link" src="img/link.svg" alt="">
+            </a>
+        </div>
+        <div class="person" data-name="Rafay" data-role="Developer" data-bio="Rafay is a passionate developer who builds robust frontend features and interactive web experiences.">
+            <img class="pfp" src="img/pp.png" alt="">
+            <h3>Rafay</h3>
+            <h4>Developer</h4>
+            <a href="">
+                <img class="link" src="img/link.svg" alt="">
+            </a>
+        </div>
+        <div class="person" data-name="Aun" data-role="Designer" data-bio="Aun crafts intuitive and appealing user interfaces, ensuring a visually cohesive brand experience.">
+            <img class="pfp" src="img/pp.png" alt="">
+            <h3>Aun</h3>
+            <h4>Designer</h4>
+            <a href="">
+                <img class="link" src="img/link.svg" alt="">
+            </a>
+        </div>
+    </div>
+    <!-- Modal -->
+    <div id="modal" class="modal hidden">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <img id="modal-img" src="img/pp.png" alt="Profile Picture">
+            <h3 id="modal-name"></h3>
+            <h4 id="modal-role"></h4>
+            <p id="modal-bio"></p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
